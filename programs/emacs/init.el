@@ -56,6 +56,7 @@
 (keymap-global-set "C-." 'dotf)
 
 (keymap-global-set "M-p" "C-y")
+(keymap-global-set "C-c n c" #'org-roam-capture)
 
 (add-hook 'prog-mode-hook 'rainbow-identifiers-mode)
 

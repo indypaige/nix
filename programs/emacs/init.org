@@ -76,6 +76,7 @@
 ** Common
 #+begin_src elisp :tangle yes
   (keymap-global-set "M-p" "C-y")
+  (keymap-global-set "C-c n c" #'org-roam-capture)
 #+end_src
 * Mode
 ** rainbow-identifiers
