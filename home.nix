@@ -25,31 +25,18 @@ in {
     autoEnable = true;
 
     enable     = true;
-
-    hyprland   = {
-      enable = false;
-    };
   };
 
   home.packages                                = with pkgs; [
     nerd-fonts.iosevka
     prismlauncher
     pavucontrol
-    lsp-plugins
     alsa-utils
-    overskride
     iosevka
     ripgrep
-    zrythm
-    ledger
-    lutris
-    godot
     nmgui
     unzip
-    slurp
     nemo
-    grim
-    vlc
     feh
   ];
 
