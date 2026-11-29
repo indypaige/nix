@@ -11,7 +11,7 @@ in {
   home.pointerCursor                           = i ./home/cursor.nix;
 
   home.shell                                   = {
-    enableBashIntegration = true;
+    enableZshIntegration = true;
   };
 
   imports                                      = [
@@ -49,7 +49,6 @@ in {
     slurp
     nemo
     grim
-    bash
     vlc
     feh
   ];
@@ -63,10 +62,7 @@ in {
   gtk                                          = i ./home/gtk.nix;
 
   services                                     = {
-    hyprpolkitagent = i ./services/hyprpolkitagent.nix;
-    hyprlauncher    = i ./services/hyprlauncher.nix;
     mpdscribble     = i ./services/mpdscribble.nix;
-    hyprpaper       = i ./services/hyprpaper.nix;
     blanket         = i ./services/blanket.nix;
     dunst           = i ./services/dunst.nix;
     emacs           = i ./services/emacs.nix;
@@ -75,10 +71,8 @@ in {
 
   programs                                     = {
     thunderbird = i ./programs/thunderbird.nix;
-    quickshell  = i ./programs/quickshell.nix;
     chromium    = i ./programs/chromium.nix;
     starship    = i ./programs/starship.nix;
-    hyprlock    = i ./programs/hyprlock.nix;
     vesktop     = i ./programs/vesktop.nix;
     wezterm     = i ./programs/wezterm/wezterm.nix;
     xmobar      = i ./programs/xmobar/xmobar.nix;
@@ -88,20 +82,7 @@ in {
     eza         = i ./programs/eza.nix;
     ssh         = i ./programs/ssh.nix;
     git         = i ./programs/git.nix;
-  };
-
-  home.file.".config/hypr/hyprtoolkit.conf"    = {
-    enable = true;
-
-    text   = ''
-    font_family_monospace = Iosevka
-    accent_secondary      = 0xFF98EAD4
-    rounding_large        = 0
-    rounding_small        = 0
-    font_family           = Iosevka
-    background            = 0xFF000000
-    accent                = 0xFF655162
-    '';
+    zsh         = i ./programs/zsh.nix;
   };
 
   home.file."side-update.sh"                   = {
@@ -128,6 +109,6 @@ in {
   };
 
   xdg.configFile."shell"                       = {
-    source = pkgs.lib.getExe pkgs.bash;
+    source = pkgs.lib.getExe pkgs.zsh;
   };
 }

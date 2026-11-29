@@ -1,5 +1,5 @@
 { ... }:
 
 {
-  enableBashIntegration = true;
+  enableZshIntegration = true;
 }

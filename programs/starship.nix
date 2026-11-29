@@ -2,7 +2,7 @@
 
 let schema = "https://starship.rs/config-schema.json";
 in {
-  enableBashIntegration  = true;
+  enableZshIntegration  = true;
 
   settings                  = {
     "$schema"   = schema;
