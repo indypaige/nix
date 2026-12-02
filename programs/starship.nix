@@ -9,6 +9,6 @@ in {
 
     add_newline = false;
 
-    format      = "$directory\\# ";
+    format      = "$directory # ";
   };
 }
