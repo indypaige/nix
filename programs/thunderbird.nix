@@ -1,5 +1,7 @@
 { ... }:
 
 {
-
+  profiles."indypaige" = {
+    isDefault = true;
+  };
 }
