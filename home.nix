@@ -49,11 +49,11 @@ in {
   gtk                                          = i ./home/gtk.nix;
 
   services                                     = {
-    mpdscribble     = i ./services/mpdscribble.nix;
-    blanket         = i ./services/blanket.nix;
-    dunst           = i ./services/dunst.nix;
-    emacs           = i ./services/emacs.nix;
-    mpd             = i ./services/mpd.nix;
+    mpdscribble = i ./services/mpdscribble.nix;
+    blanket     = i ./services/blanket.nix;
+    dunst       = i ./services/dunst.nix;
+    emacs       = i ./services/emacs.nix;
+    mpd         = i ./services/mpd.nix;
   };
 
   programs                                     = {

@@ -6,7 +6,7 @@
   };
 
   extensions = [
-			{ id = "eimadpbcbfnmbkopoojfekhnkhdbieeh"; } # darkreader
-			{ id = "aeblfdkhhhdcdjpifhhbdiojplfjncoa"; } # 1password
+    { id = "eimadpbcbfnmbkopoojfekhnkhdbieeh"; } # darkreader
+    { id = "ddkjiahejlhfcafbddmgiahcphecmpfh"; } # uBlock
   ];
 }

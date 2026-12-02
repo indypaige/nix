@@ -61,12 +61,12 @@ myConfig = def
   , workspaces         = myWorkspaces
   }
 
-
 myManageHook :: ManageHook
 myManageHook = composeAll
   [ className =? "Emacs"       --> doShift "programming"
   , className =? "vesktop"     --> doShift "social"
   , className =? "thunderbird" --> doShift "communication"
+  , className =? "cider"       --> doShift "music"
   ]
 
 myStartupHook :: X ()
@@ -74,12 +74,14 @@ myStartupHook = do
   spawn "feh --bg-fill --randomize ~/Pictures/Wallpapers/*"
   spawn "thunderbird"
   spawn "vesktop"
+  spawn "cider-2"
   spawn "emacs"
 
 myWorkspaces :: [WorkspaceId]
 myWorkspaces = [ "programming"
                , "social"
                , "communication"
+               , "music"
                ]
 
 main :: IO ()

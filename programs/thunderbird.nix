@@ -1,7 +1,5 @@
 { ... }:
 
 {
-  profiles."primlove" = {
-    isDefault = true;
-  };
+
 }

@@ -7,5 +7,6 @@ auto-save-list/
 tramp
 .emacs.desktop
 .emacs.desktop.lock
+.direnv/
 
 dist-newstyle/
