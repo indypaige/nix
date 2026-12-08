@@ -18,6 +18,7 @@ in {
     haskell-mode
     org-contrib
     ledger-mode
+    kotlin-mode
     inheritenv
     yaml-mode
     rust-mode
