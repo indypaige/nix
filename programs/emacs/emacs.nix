@@ -20,6 +20,7 @@ in {
     ledger-mode
     kotlin-mode
     inheritenv
+    swift-mode
     yaml-mode
     rust-mode
     org-recur
