@@ -3,6 +3,7 @@ module Main where
 import XMonad.Hooks.StatusBar.PP
 import XMonad.Hooks.EwmhDesktops
 import XMonad.Hooks.DynamicLog
+import XMonad.Hooks.SetWMName
 import XMonad.Hooks.StatusBar
 import XMonad.Util.EZConfig
 import XMonad.Util.Loggers
@@ -59,6 +60,7 @@ myConfig = def
   , manageHook         = myManageHook
   , startupHook        = myStartupHook
   , workspaces         = myWorkspaces
+  , logHook            = setWMName "LG3D"
   }
 
 myManageHook :: ManageHook
