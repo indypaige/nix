@@ -55,6 +55,23 @@
 
 (keymap-global-set "C-." 'dotf)
 
+(defun length-desc(x y)
+(> (length x) (length y)))
+
+(defun sort-desc()
+  (sort
+   (string-lines
+    (buffer-substring (region-beginning) (region-end)))
+   'length-desc))
+
+(defun desc()
+  (interactive)
+  (let ((sorted (sort-desc)))
+    (delete-region (region-beginning) (region-end))
+    (insert (string-join sorted "\n"))))
+
+(keymap-global-set "C-;" 'desc)
+
 (keymap-global-set "M-p" "C-y")
 (keymap-global-set "C-c n c" #'org-roam-capture)
 
