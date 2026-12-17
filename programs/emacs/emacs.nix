@@ -21,6 +21,7 @@ in {
     kotlin-mode
     inheritenv
     swift-mode
+    pdf-tools
     yaml-mode
     rust-mode
     org-recur
