@@ -157,6 +157,10 @@
 
   (add-hook 'prog-mode-hook 'whitespace-mode)
 #+end_src
+** pdf-tools
+#+begin_src elisp :tangle yes
+  (pdf-tools-install)
+#+end_src
 ** org-recur
 #+begin_src elisp :tangle yes
   (require 'org-recur)

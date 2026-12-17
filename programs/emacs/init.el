@@ -119,6 +119,8 @@
 
 (add-hook 'prog-mode-hook 'whitespace-mode)
 
+(pdf-tools-install)
+
 (require 'org-recur)
 
 (add-hook 'org-agenda-mode-hook #'org-recur-agenda-mode)
