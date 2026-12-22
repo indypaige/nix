@@ -16,6 +16,7 @@ in {
     org-superstar
     gdscript-mode
     haskell-mode
+    racket-mode
     org-contrib
     ledger-mode
     kotlin-mode
