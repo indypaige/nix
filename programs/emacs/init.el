@@ -313,10 +313,4 @@
 (require 'envrc)
 (envrc-global-mode)
 
-(add-hook 'envrc-after-update-hook
-          (lambda ()
-            (when (derived-mode-p 'racket-mode)
-              (setq-local racket-program
-                          (or (executable-find "racket") "racket")))))
-
 (setq envrc-show-summary-in-minibuffer nil)
