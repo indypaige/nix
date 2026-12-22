@@ -114,7 +114,8 @@
 (add-hook 'org-mode-hook (lambda () (org-superstar-mode 1)))
 
 (with-eval-after-load 'racket-mode
-  (define-key racket-mode-map (kbd "C-~") #'racket-run))
+  (define-key racket-mode-map (kbd "C-`") #'racket-run)
+  (define-key racket-repl-mode-map (kbd "C-c C-k") #'racket-repl-clear))
 
 (require 'whitespace)
 
