@@ -191,11 +191,6 @@
 (with-eval-after-load 'tramp
   (add-to-list 'tramp-remote-path 'tramp-own-remote-path))
 
-(require 'inheritenv)
-(envrc-global-mode)
-
-(setq envrc-show-summary-in-minibuffer nil)
-
 (require 'smex)
 (smex-initialize)
 
@@ -313,3 +308,12 @@
 
 (ido-everywhere 1)
 (ido-mode 1)
+
+(require 'inheritenv)
+(require 'envrc)
+(envrc-global-mode)
+
+(with-eval-after-load 'racket-mode
+  (inheritenv-add-advice 'racket--back-end-args->command))
+
+(setq envrc-show-summary-in-minibuffer nil)
