@@ -19,6 +19,7 @@ in {
     org-contrib
     ledger-mode
     kotlin-mode
+    idris2-mode
     inheritenv
     swift-mode
     pdf-tools
