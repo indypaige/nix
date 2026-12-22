@@ -384,7 +384,7 @@
   (envrc-global-mode)
 
   (with-eval-after-load 'racket-mode
-    (inheritenv-add-advice 'racket--back-end-args->command))
+    (inheritenv-add-advice 'racket--start-back-end))
 
   (setq envrc-show-summary-in-minibuffer nil)
 #+end_src
