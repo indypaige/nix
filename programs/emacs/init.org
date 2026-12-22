@@ -383,8 +383,11 @@
   (require 'envrc)
   (envrc-global-mode)
 
-  (with-eval-after-load 'racket-mode
-    (inheritenv-add-advice 'racket--start-back-end))
+  (add-hook 'envrc-after-update-hook
+            (lambda ()
+              (when (derived-mode-p 'racket-mode)
+                (setq-local racket-program
+                            (or (executable-find "racket") "racket")))))
 
   (setq envrc-show-summary-in-minibuffer nil)
 #+end_src
