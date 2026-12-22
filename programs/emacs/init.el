@@ -113,6 +113,9 @@
 
 (add-hook 'org-mode-hook (lambda () (org-superstar-mode 1)))
 
+(with-eval-after-load 'racket-mode
+  (define-key racket-mode-map (kbd "C-~") #'racket-run))
+
 (require 'whitespace)
 
 (setq whitespace-style '(face spaces space-mark))

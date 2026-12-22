@@ -149,6 +149,11 @@
 #+begin_src elisp :tangle yes
   (add-hook 'org-mode-hook (lambda () (org-superstar-mode 1)))
 #+end_src
+** racket-mode
+#+begin_src elisp :tangle yes
+  (with-eval-after-load 'racket-mode
+    (define-key racket-mode-map (kbd "C-~") #'racket-run))
+#+end_src
 ** whitespace
 #+begin_src elisp :tangle yes
   (require 'whitespace)
