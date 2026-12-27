@@ -36,7 +36,6 @@ in {
     org-roam
     tuareg
     elcord
-    quack
     envrc
     magit
     dash
